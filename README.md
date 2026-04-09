@@ -1,2 +1,16 @@
-# xxkk-download
-Download resources and installation guides for XXKK Exchange apps, providing access to the cryptocurrency trading platform on mobile and desktop devices with secure and fast trading features.
+# XXKK Download
+
+Access XXKK Exchange on all your devices.
+
+## Platforms
+- iOS
+- Android
+- Web trading
+
+## Features
+- Secure login
+- Real-time trading
+- Futures & spot markets
+
+## Keywords
+XXKK Exchange, crypto app download, trading platform app, mobile crypto trading
